@@ -5,17 +5,16 @@ const filters = [...document.querySelectorAll('.filter')];
 const empty = document.getElementById('empty');
 
 let activeCategory = 'All';
+let activeCategories = ['All'];
 
 function updateTools() {
-  if (!search) return;
-
-  const query = search.value.toLowerCase().trim();
+  const query = search ? search.value.toLowerCase().trim() : '';
   let count = 0;
 
   cards.forEach(card => {
     const categoryMatch =
       activeCategory === 'All' ||
-      card.dataset.cat === activeCategory;
+      activeCategories.includes(card.dataset.cat);
 
     const searchMatch =
       (card.innerText + ' ' + (card.dataset.name || ''))
@@ -39,6 +38,38 @@ filters.forEach(button => {
 
     button.classList.add('active');
     activeCategory = button.dataset.cat;
+    activeCategories = [activeCategory];
+
+    updateTools();
+  });
+});
+
+const homeCategoryMap = {
+  'Productivity': ['Productivity'],
+  'Design': ['Images'],
+  'Video & Audio': ['Video', 'Audio'],
+  'Developer': ['Productivity'],
+  'Education': ['Research', 'Writing'],
+  'Business': ['Productivity', 'Writing']
+};
+
+document.querySelectorAll('.home-category').forEach(link => {
+  link.addEventListener('click', () => {
+    const label = link.querySelector('b')?.textContent.trim();
+
+    activeCategories = homeCategoryMap[label] || ['All'];
+    activeCategory = label;
+
+    filters.forEach(item => item.classList.remove('active'));
+
+    const matchingFilter = filters.find(item =>
+      activeCategories.length === 1 &&
+      item.dataset.cat === activeCategories[0]
+    );
+
+    if (matchingFilter) {
+      matchingFilter.classList.add('active');
+    }
 
     updateTools();
   });
