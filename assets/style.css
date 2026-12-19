@@ -815,3 +815,58 @@ footer {
 .article strong {
   color: #29213e !important;
 }
+
+/* DESIGN 4 - SEARCH BAR */
+
+.tools-search {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 650px;
+  margin: 25px auto 30px;
+  padding: 8px;
+  background: #ffffff;
+  border: 1px solid #e9defa;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(70, 40, 120, 0.08);
+}
+
+.tools-search input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px 16px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #211a35;
+  font-size: 15px;
+}
+
+.tools-search input::placeholder {
+  color: #898198;
+}
+
+.tools-search button {
+  padding: 13px 22px;
+  border: none;
+  border-radius: 12px;
+  background: #7438d5;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tools-search button:hover {
+  background: #5f27bd;
+}
+
+@media (max-width: 500px) {
+  .tools-search {
+    gap: 5px;
+  }
+
+  .tools-search button {
+    padding: 12px 13px;
+  }
+}
