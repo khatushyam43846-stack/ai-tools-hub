@@ -730,3 +730,88 @@ footer {
     font-size: 36px;
   }
 }
+
+/* =====================================
+   DESIGN 4 - OTHER PAGES LIGHT THEME
+===================================== */
+
+/* About, Contact, Privacy and Terms */
+.page-hero,
+.guide-intro {
+  color: #211a35;
+}
+
+.page-hero h1,
+.guide-intro h1 {
+  color: #211a35;
+}
+
+.page-hero p,
+.guide-intro p,
+.guide-final p {
+  color: #625b70 !important;
+}
+
+.content-panel,
+.guide-block,
+.article .panel {
+  background: #ffffff !important;
+  border: 1px solid #eee7fa !important;
+  border-radius: 20px !important;
+  box-shadow: 0 8px 28px rgba(70,40,120,.07);
+  color: #29213e !important;
+}
+
+.content-panel h2,
+.content-panel h3,
+.article h1,
+.article h2,
+.article h3,
+.guide-block h2,
+.guide-block h3 {
+  color: #211a35 !important;
+}
+
+.content-panel p,
+.content-panel li,
+.article p,
+.article li,
+.guide-block p,
+.guide-block li {
+  color: #514960 !important;
+}
+
+.article .tip,
+.content-panel .notice,
+.guide-block .caution {
+  background: #f3edff !important;
+  color: #514960 !important;
+  border-color: #9868e8 !important;
+}
+
+.guide-nav a {
+  background: #ffffff !important;
+  color: #514960 !important;
+  border-color: #e7def5 !important;
+}
+
+.prompt {
+  background: #f5f0ff !important;
+  color: #302343 !important;
+  border-color: #e5d9fa !important;
+}
+
+.article a,
+.content-panel a,
+.guide-block a {
+  color: #7438d5 !important;
+}
+
+/* Students page text readability */
+.article .tagline {
+  color: #7438d5 !important;
+}
+
+.article strong {
+  color: #29213e !important;
+}
