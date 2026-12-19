@@ -1214,3 +1214,64 @@ footer a:hover {
   border-radius: 0 !important;
   box-shadow: none !important;
 }
+
+/* AI BRAND LOGO SHOWCASE */
+
+.ai-brand-showcase {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(90px, 125px));
+  gap: 20px !important;
+  align-content: center;
+  justify-content: center;
+  padding: 25px;
+}
+
+.ai-brand-tile {
+  min-height: 125px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  background: linear-gradient(145deg, #202B58, #121A3B);
+  border: 1px solid #6250A9;
+  border-radius: 22px;
+  box-shadow: 0 10px 28px #0005, 0 0 16px #7137D933;
+  transition: .25s ease;
+}
+
+.ai-brand-tile:hover {
+  transform: translateY(-7px);
+  border-color: #A56BFF;
+  box-shadow: 0 14px 30px #852BFF44;
+}
+
+.ai-brand-tile img {
+  width: 43px;
+  height: 43px;
+  object-fit: contain;
+}
+
+.ai-brand-tile span {
+  color: #F0EEFF;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: center;
+}
+
+@media(max-width: 650px) {
+  .ai-brand-showcase {
+    grid-template-columns: repeat(3, minmax(75px, 1fr));
+    gap: 10px !important;
+    padding: 10px;
+  }
+
+  .ai-brand-tile {
+    min-height: 100px;
+  }
+
+  .ai-brand-tile img {
+    width: 34px;
+    height: 34px;
+  }
+}
