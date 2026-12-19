@@ -1203,3 +1203,14 @@ footer a:hover {
 .navlinks a.active {
   border-radius: 8px !important;
 }
+
+/* NAVIGATION ACTIVE TEXT ONLY */
+
+.navlinks a:hover,
+.navlinks a.active,
+.navlinks a:focus {
+  color: #B77AFF !important;
+  background: transparent !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
