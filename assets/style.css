@@ -1275,3 +1275,19 @@ footer a:hover {
     height: 34px;
   }
 }
+/* AI TOOLS HUB HERO IMAGE */
+.hero-image-section {
+  width: 100%;
+  max-width: 1400px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.hero-banner-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 24px;
+  object-fit: contain;
+  box-shadow: 0 12px 40px rgba(133, 43, 255, 0.18);
+}
