@@ -1291,3 +1291,19 @@ footer a:hover {
   object-fit: contain;
   box-shadow: 0 12px 40px rgba(133, 43, 255, 0.18);
 }
+/* RESTORE ORIGINAL DESIGN 4 HERO */
+.hero-image-section {
+  display: none !important;
+}
+
+.hero.design4-hero {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+}
+
+@media (max-width: 700px) {
+  .hero.design4-hero {
+    grid-template-columns: 1fr;
+  }
+}
