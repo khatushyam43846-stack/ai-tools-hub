@@ -352,17 +352,18 @@ input:focus-visible {
   }
 }
 /* =====================================
-   AI TOOLS HUB — PURPLE PREMIUM DESIGN 4
+   AI TOOLS HUB — DESIGN 4 PURPLE PREMIUM
+   Clean White + Purple Gradient
 ===================================== */
 
 :root {
-  --bg: #0b0718;
-  --surface: #151027;
-  --surface-2: #1d1635;
-  --purple: #9b6dff;
-  --purple-light: #c4a5ff;
-  --text: #f8f5ff;
-  --muted: #aaa0c2;
+  --bg: #f8f7ff;
+  --surface: #ffffff;
+  --surface-2: #f1edff;
+  --purple: #7950e8;
+  --purple-light: #a78bfa;
+  --text: #211a35;
+  --muted: #716b80;
 }
 
 html {
@@ -370,61 +371,101 @@ html {
 }
 
 body {
-  background: #0b0718 !important;
-  color: #f8f5ff !important;
+  background: #f8f7ff !important;
+  color: #211a35 !important;
 }
 
 header, nav {
-  background: rgba(15, 10, 30, 0.96) !important;
-  border-color: rgba(180, 140, 255, 0.18) !important;
-}
-
-section, .card, .tool-card, .category-card,
-.feature-card, .guide-card {
-  background: #17112b !important;
-  border: 1px solid rgba(174, 132, 255, 0.18) !important;
-  border-radius: 18px !important;
+  background: rgba(255,255,255,.96) !important;
+  border-bottom: 1px solid #e9e3f8 !important;
+  box-shadow: 0 3px 18px rgba(65,40,120,.05);
 }
 
 h1, h2, h3, h4 {
-  color: #f8f5ff !important;
+  color: #211a35 !important;
 }
 
-p, .description, .subtitle {
-  color: #b9afcf !important;
+p {
+  color: #716b80 !important;
 }
 
-a {
-  color: #c4a5ff;
+.hero::before {
+  background: linear-gradient(135deg,#f1eaff,#ffffff 65%) !important;
+  border: 1px solid #e7ddff !important;
 }
 
-button, .btn, .button {
-  background: linear-gradient(135deg, #8b5cf6, #6d28d9) !important;
-  color: #fff !important;
+.searchbox {
+  background: #ffffff !important;
+  border: 1px solid #dcd0ff !important;
+  box-shadow: 0 8px 30px rgba(100,70,180,.08);
+}
+
+.searchbox input,
+input, select, textarea {
+  background: #ffffff !important;
+  color: #211a35 !important;
+  border: 1px solid #ded6ef !important;
+}
+
+button, .btn, .nav-cta {
+  background: linear-gradient(120deg,#8657ee,#6540d5) !important;
+  color: #ffffff !important;
   border: none !important;
   border-radius: 12px !important;
-  transition: 0.25s ease;
 }
 
-button:hover, .btn:hover, .button:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 25px rgba(139, 92, 246, 0.3);
+.stats > div {
+  background: #ffffff !important;
+  border: 1px solid #e9e2f7 !important;
+  box-shadow: 0 5px 18px rgba(65,40,120,.04);
 }
 
-input, select, textarea {
-  background: #1d1635 !important;
-  color: #fff !important;
-  border: 1px solid rgba(174, 132, 255, 0.3) !important;
-  border-radius: 10px !important;
+.card, .info-card {
+  background: #ffffff !important;
+  border: 1px solid #e9e3f5 !important;
+  border-radius: 18px !important;
+  box-shadow: 0 7px 24px rgba(65,40,120,.05);
 }
 
-.tool-card:hover, .card:hover, .category-card:hover {
-  border-color: #9b6dff !important;
-  box-shadow: 0 10px 30px rgba(139, 92, 246, 0.15);
-  transform: translateY(-3px);
+.card:hover, .info-card:hover {
+  border-color: #a78bfa !important;
+  box-shadow: 0 12px 30px rgba(100,70,180,.12);
+  transform: translateY(-4px);
+}
+
+.logo {
+  background: #f0eaff !important;
+}
+
+.tag {
+  background: #f1edff !important;
+  color: #7046d0 !important;
+  border-color: #e3d8ff !important;
+}
+
+.filter {
+  background: #ffffff !important;
+  color: #6540b5 !important;
+  border: 1px solid #ded3f5 !important;
+}
+
+.filter.active {
+  background: linear-gradient(120deg,#8657ee,#6540d5) !important;
+  color: #ffffff !important;
+}
+
+.visit {
+  background: #f1edff !important;
+  color: #7046d0 !important;
+  border-color: #ded3ff !important;
+}
+
+.banner {
+  background: linear-gradient(120deg,#eee7ff,#ffffff) !important;
+  border: 1px solid #ded3ff !important;
 }
 
 footer {
-  background: #100a20 !important;
-  border-top: 1px solid rgba(174, 132, 255, 0.2) !important;
+  background: #ffffff !important;
+  border-top: 1px solid #e9e3f5 !important;
 }
