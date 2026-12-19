@@ -1180,3 +1180,26 @@ footer a:hover {
     border-color: #3B3475 !important;
   }
 }
+
+/* FIX WHITE NAVIGATION BACKGROUND */
+
+.navlinks {
+  background: #111A38 !important;
+  border: 1px solid #303A70 !important;
+  border-radius: 12px !important;
+  box-shadow: none !important;
+}
+
+.navlinks a {
+  color: #C9C8E8 !important;
+}
+
+.navlinks a:hover,
+.navlinks a.active {
+  color: #B77AFF !important;
+  background: #25204F !important;
+}
+
+.navlinks a.active {
+  border-radius: 8px !important;
+}
