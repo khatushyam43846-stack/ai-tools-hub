@@ -877,3 +877,306 @@ footer {
   font-size: 12px !important;
   font-weight: 600 !important;
 }
+
+/* =========================================
+   AI TOOLS HUB - NAVY BLUE + ELECTRIC PURPLE
+========================================= */
+
+:root {
+  --bg: #080D24;
+  --surface: #111A38;
+  --surface-2: #172348;
+  --purple: #852BFF;
+  --purple-light: #B66BFF;
+  --blue: #168BFF;
+  --text: #F0EEFF;
+  --muted: #B8B9D6;
+  --border: #303A70;
+}
+
+body {
+  background:
+    radial-gradient(ellipse at 15% 5%, #252064 0%, transparent 35%),
+    radial-gradient(ellipse at 90% 20%, #171D55 0%, transparent 35%),
+    #080D24 !important;
+  color: var(--text) !important;
+}
+
+header {
+  background: rgba(7, 11, 35, .96) !important;
+  border-bottom: 1px solid #45318C !important;
+  box-shadow: 0 5px 25px #0005 !important;
+}
+
+nav, .navlinks {
+  color: #D9D8F4 !important;
+}
+
+nav a:hover,
+nav a.active,
+.navlinks a.active {
+  color: #C18BFF !important;
+}
+
+.brand {
+  color: #F4F0FF !important;
+}
+
+h1, h2, h3, h4,
+.section h2,
+.info-section h2 {
+  color: #F3F0FF !important;
+}
+
+p {
+  color: var(--muted) !important;
+}
+
+/* HERO SECTION */
+
+.design4-hero {
+  background:
+    radial-gradient(circle at 85% 30%, #34217B 0%, transparent 42%),
+    linear-gradient(120deg, #101A3C, #11102F) !important;
+  border: 1px solid #49358E !important;
+  box-shadow: 0 15px 45px #0005 !important;
+}
+
+.design4-hero .hero-subtitle {
+  color: #D5D2F0 !important;
+}
+
+.design4-hero .eyebrow {
+  background: #25164F !important;
+  color: #D9B8FF !important;
+  border: 1px solid #7440C8 !important;
+}
+
+.design4-hero h1 em {
+  background: linear-gradient(100deg, #A65BFF, #4E9FFF) !important;
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  color: transparent !important;
+}
+
+.hero-visual {
+  background: radial-gradient(ellipse, #34227B 0%, #171D4B 48%, transparent 75%) !important;
+}
+
+.float-tile {
+  background: linear-gradient(145deg, #202B58, #171A40) !important;
+  border: 1px solid #6551B5 !important;
+  color: #D8B8FF !important;
+  box-shadow: 0 10px 30px #0006, 0 0 18px #7137D955 !important;
+}
+
+/* SEARCH BAR */
+
+.tools-search,
+.searchbox {
+  background: #131D40 !important;
+  border: 1px solid #55419B !important;
+  box-shadow: 0 8px 28px #0005 !important;
+}
+
+.tools-search input,
+.searchbox input {
+  background: transparent !important;
+  color: #F4F0FF !important;
+  border: none !important;
+}
+
+.tools-search input::placeholder,
+.searchbox input::placeholder {
+  color: #AAA9D0 !important;
+}
+
+.tools-search button,
+.searchbox button,
+.hero-button,
+.nav-cta {
+  background: linear-gradient(110deg, #7928F5, #A12BFF) !important;
+  color: #FFFFFF !important;
+  border: 1px solid #B16AFF !important;
+  box-shadow: 0 5px 20px #852BFF55 !important;
+}
+
+/* CATEGORY CARDS */
+
+.home-category {
+  background: linear-gradient(145deg, #172348, #111A38) !important;
+  color: #F0EDFF !important;
+  border: 1px solid #39457E !important;
+  box-shadow: 0 7px 22px #0004 !important;
+}
+
+.home-category small {
+  color: #B8B9D6 !important;
+}
+
+.home-category:hover {
+  border-color: #A05BFF !important;
+  box-shadow: 0 10px 28px #762BFF44 !important;
+}
+
+/* FILTER BUTTONS */
+
+.filter {
+  background: #151F42 !important;
+  color: #D5D5F0 !important;
+  border: 1px solid #384579 !important;
+}
+
+.filter.active,
+.filter:hover {
+  background: linear-gradient(110deg, #7128E8, #963DFF) !important;
+  color: #FFFFFF !important;
+  border-color: #A96AFF !important;
+}
+
+/* AI TOOL CARDS */
+
+.card,
+.info-card,
+.content-panel,
+.guide-block,
+.article .panel {
+  background: linear-gradient(145deg, #172348, #101832) !important;
+  border: 1px solid #354477 !important;
+  border-radius: 18px !important;
+  color: #F0EEFF !important;
+  box-shadow: 0 8px 26px #0004 !important;
+}
+
+.card:hover,
+.info-card:hover {
+  border-color: #8650E8 !important;
+  box-shadow: 0 12px 32px #762BFF33 !important;
+}
+
+.card h3,
+.info-card h3,
+.content-panel h2,
+.content-panel h3,
+.article h1,
+.article h2,
+.article h3,
+.guide-block h2,
+.guide-block h3 {
+  color: #F3F0FF !important;
+}
+
+.card p,
+.info-card p,
+.content-panel p,
+.content-panel li,
+.article p,
+.article li,
+.guide-block p,
+.guide-block li {
+  color: #C1C2DF !important;
+}
+
+.logo {
+  background: #25295C !important;
+  border: 1px solid #5545A0 !important;
+}
+
+.tag {
+  background: #29205B !important;
+  color: #D7B5FF !important;
+  border: 1px solid #6945AD !important;
+}
+
+.cardbottom .price {
+  color: #D0B8FF !important;
+  font-weight: 650 !important;
+}
+
+.visit {
+  background: #25205B !important;
+  color: #BDA4FF !important;
+  border: 1px solid #6544B5 !important;
+}
+
+.empty {
+  background: #121C3B !important;
+  color: #D0C9EE !important;
+  border-color: #55419B !important;
+}
+
+/* OTHER PAGES */
+
+.page-hero h1,
+.page-hero p,
+.guide-intro h1,
+.guide-intro p,
+.guide-final p {
+  color: #F0EEFF !important;
+}
+
+.content-panel a,
+.article a,
+.guide-block a {
+  color: #B995FF !important;
+}
+
+.article .tip,
+.content-panel .notice,
+.guide-block .caution,
+.prompt,
+.tipline {
+  background: #211D50 !important;
+  color: #DAD4F5 !important;
+  border: 1px solid #59439C !important;
+}
+
+.guide-nav a {
+  background: #172348 !important;
+  color: #E1D9FF !important;
+  border-color: #414C83 !important;
+}
+
+.article .tagline,
+.article strong {
+  color: #D2B3FF !important;
+}
+
+/* BANNER AND FOOTER */
+
+.banner {
+  background: linear-gradient(120deg, #171F4B, #21164C) !important;
+  border: 1px solid #6245AC !important;
+}
+
+.banner h2 {
+  color: #F3F0FF !important;
+}
+
+.banner p {
+  color: #C6C5E2 !important;
+}
+
+.banner a {
+  background: linear-gradient(110deg, #7928F5, #A12BFF) !important;
+  color: #FFFFFF !important;
+}
+
+footer {
+  background: #090F29 !important;
+  border-top: 1px solid #343A70 !important;
+  color: #B8B9D6 !important;
+}
+
+footer a:hover {
+  color: #C28BFF !important;
+}
+
+/* MOBILE */
+
+@media(max-width: 650px) {
+  .navlinks {
+    background: #0C1431 !important;
+    border-color: #3B3475 !important;
+  }
+}
