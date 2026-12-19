@@ -870,3 +870,10 @@ footer {
     padding: 12px 13px;
   }
 }
+
+/* Make Assistant text clearly visible */
+.cardbottom .price {
+  color: #51406f !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+}
