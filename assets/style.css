@@ -1853,3 +1853,45 @@ html {
 .article .tip strong {
   color: #FFFFFF !important;
 }
+/* FINAL MOBILE MENU FIX */
+
+@media (max-width: 650px) {
+  .nav {
+    position: relative !important;
+  }
+
+  .menu-toggle {
+    display: block !important;
+    position: relative;
+    z-index: 20;
+    cursor: pointer;
+  }
+
+  .navlinks {
+    display: none !important;
+    position: absolute !important;
+    top: 100% !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    background: #0B1220 !important;
+    padding: 18px 20px !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 15px !important;
+    z-index: 15 !important;
+  }
+
+  .navlinks.open {
+    display: flex !important;
+  }
+
+  .navlinks a {
+    display: block !important;
+    padding: 8px 0 !important;
+  }
+
+  .nav-cta {
+    display: none !important;
+  }
+}
