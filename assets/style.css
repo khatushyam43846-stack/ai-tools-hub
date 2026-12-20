@@ -1752,3 +1752,40 @@ footer a:hover {
 html {
   scroll-behavior: smooth;
 }
+/* STUDENTS AI TOOLS - TEXT READABILITY FIX */
+
+.article h1,
+.article h2,
+.article h3 {
+  color: #FFFFFF !important;
+}
+
+.article p,
+.article li {
+  color: #E0E2F5 !important;
+  line-height: 1.8;
+}
+
+.article .intro {
+  color: #E6E3F7 !important;
+}
+
+.article .panel {
+  color: #FFFFFF !important;
+}
+
+.article .panel strong {
+  color: #FFFFFF !important;
+}
+
+.article .panel li {
+  color: #E0E2F5 !important;
+}
+
+.article strong {
+  color: #FFFFFF !important;
+}
+
+.article a {
+  color: #C49AFF !important;
+}
