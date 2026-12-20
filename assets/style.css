@@ -1709,3 +1709,46 @@ footer a:hover {
     display: none;
   }
 }
+/* PREMIUM GUIDE NAVIGATION */
+.guide-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.guide-nav a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 18px;
+  border: 1px solid #394779;
+  border-radius: 30px;
+  background: #111A38;
+  color: #D0CDEA;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+
+.guide-nav a:hover {
+  color: #FFFFFF;
+  border-color: #9865FF;
+  background: #25164A;
+  box-shadow: 0 0 16px rgba(133, 43, 255, 0.35);
+  transform: translateY(-2px);
+}
+
+.guide-nav a:active {
+  background: linear-gradient(110deg, #7928F5, #A12BFF);
+  color: #FFFFFF;
+}
+
+.guide-nav a:focus-visible {
+  outline: 2px solid #A879FF;
+  outline-offset: 3px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
