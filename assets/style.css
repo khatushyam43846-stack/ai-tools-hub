@@ -1532,3 +1532,23 @@ footer a:hover {
     letter-spacing: -0.5px;
   }
 }
+/* PREMIUM AI TOOL CARDS */
+.card {
+  background: linear-gradient(145deg, #111A38, #172348) !important;
+  border: 1px solid #303A70 !important;
+  border-radius: 18px !important;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease !important;
+}
+
+.card:hover {
+  border-color: #852BFF !important;
+  box-shadow: 0 10px 28px rgba(133, 43, 255, 0.18) !important;
+}
+
+.card h3 {
+  color: #F0EEFF !important;
+}
+
+.card p {
+  color: #B8B9D6 !important;
+}
