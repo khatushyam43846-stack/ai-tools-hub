@@ -1895,3 +1895,38 @@ html {
     display: none !important;
   }
 }
+/* MOBILE NAVIGATION OVERFLOW FIX */
+
+@media screen and (max-width: 650px) {
+  .nav {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    position: relative !important;
+    min-height: 66px !important;
+  }
+
+  .menu-toggle {
+    display: block !important;
+    flex-shrink: 0 !important;
+  }
+
+  .navlinks {
+    display: none !important;
+  }
+
+  .navlinks.open {
+    display: flex !important;
+    position: absolute !important;
+    top: 100% !important;
+    left: 0 !important;
+    right: 0 !important;
+    flex-direction: column !important;
+    background: #0B1220 !important;
+    padding: 16px !important;
+    z-index: 1000 !important;
+  }
+
+  .nav-cta {
+    display: none !important;
+  }
+}
