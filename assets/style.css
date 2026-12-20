@@ -1825,3 +1825,31 @@ html {
 .article .prompt {
   color: #E8E8F8 !important;
 }
+/* STUDENT PAGE - EXAMPLE TEXT CONTRAST FIX */
+
+.article .panel,
+.article .panel p,
+.article .panel li,
+.article .panel strong,
+.article .panel h3 {
+  color: #FFFFFF !important;
+}
+
+.article .panel p {
+  color: #F0EEFF !important;
+  line-height: 1.8 !important;
+}
+
+.article .panel strong {
+  color: #FFFFFF !important;
+}
+
+.article .panel a {
+  color: #C49AFF !important;
+  font-weight: 600 !important;
+}
+
+.article .tip,
+.article .tip strong {
+  color: #FFFFFF !important;
+}
