@@ -1446,3 +1446,9 @@ footer a:hover {
     padding: 12px;
   }
 }
+/* CHATGPT LOGO VISIBILITY FIX */
+.ai-brand-tile:first-child img {
+  filter: brightness(0) invert(1) !important;
+  display: block !important;
+  opacity: 1 !important;
+}
