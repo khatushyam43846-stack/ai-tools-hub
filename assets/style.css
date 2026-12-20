@@ -1408,3 +1408,41 @@ footer a:hover {
 .ai-brand-tile:nth-child(n) {
   animation: none !important;
 }
+/* AI LOGO GRID ALIGNMENT */
+.ai-brand-showcase {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(110px, 125px));
+  gap: 16px !important;
+  justify-content: center;
+  align-content: center;
+  padding: 20px;
+}
+
+.ai-brand-tile {
+  width: 100%;
+  min-height: 120px;
+  box-sizing: border-box;
+  padding: 14px 8px;
+  text-align: center;
+}
+
+.ai-brand-tile img {
+  width: 46px !important;
+  height: 46px !important;
+  object-fit: contain;
+}
+
+.ai-brand-tile span {
+  font-size: 12px !important;
+  text-align: center;
+}
+
+@media (max-width: 650px) {
+  .ai-brand-showcase {
+    grid-template-columns: repeat(2, minmax(110px, 1fr));
+    max-width: 320px;
+    margin: 0 auto;
+    gap: 12px !important;
+    padding: 12px;
+  }
+}
