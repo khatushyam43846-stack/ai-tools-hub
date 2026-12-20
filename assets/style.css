@@ -1552,3 +1552,160 @@ footer a:hover {
 .card p {
   color: #B8B9D6 !important;
 }
+/* PREMIUM SEARCH BAR */
+.tools-search {
+  background: #111A38 !important;
+  border: 1px solid #394779 !important;
+  border-radius: 16px !important;
+  box-shadow: 0 8px 25px #0004 !important;
+}
+.tools-search input {
+  color: #F0EEFF !important;
+}
+.tools-search input::placeholder {
+  color: #A9ACCC !important;
+}
+.tools-search:focus-within {
+  border-color: #9865FF !important;
+}
+.tools-search button {
+  background: linear-gradient(110deg,#7928F5,#A12BFF) !important;
+  color: white !important;
+}
+
+/* CATEGORY FILTERS */
+.filters { gap: 12px !important; }
+.filter {
+  background: #111A38 !important;
+  border: 1px solid #394779 !important;
+  color: #D0CDEA !important;
+  border-radius: 30px !important;
+  padding: 10px 18px !important;
+}
+.filter:hover {
+  border-color: #9865FF !important;
+  color: white !important;
+}
+.filter.active {
+  background: linear-gradient(110deg,#7928F5,#A12BFF) !important;
+  border-color: transparent !important;
+  color: white !important;
+}
+
+/* ALL INNER PAGES PREMIUM THEME */
+.page-hero,
+.guide-intro {
+  color: #F0EEFF !important;
+}
+.page-hero h1,
+.page-hero p,
+.guide-intro h1,
+.guide-intro p,
+.guide-final p {
+  color: #F0EEFF !important;
+}
+.content-panel,
+.guide-block,
+.article .panel {
+  background: linear-gradient(145deg,#111A38,#172348) !important;
+  border: 1px solid #394779 !important;
+  border-radius: 20px !important;
+  color: #F0EEFF !important;
+}
+.content-panel h2,
+.content-panel h3,
+.article h1,
+.article h2,
+.article h3,
+.guide-block h2,
+.guide-block h3 {
+  color: #F0EEFF !important;
+}
+.content-panel p,
+.content-panel li,
+.article p,
+.article li,
+.guide-block p,
+.guide-block li {
+  color: #C5C7E3 !important;
+}
+.content-panel a,
+.article a,
+.guide-block a {
+  color: #B995FF !important;
+}
+.content-panel .notice,
+.article .tip,
+.guide-block .caution,
+.prompt,
+.tipline {
+  background: #211D50 !important;
+  color: #DAD4F5 !important;
+  border: 1px solid #59439C !important;
+}
+.guide-nav a {
+  background: #172348 !important;
+  color: #E1D9FF !important;
+  border: 1px solid #414C83 !important;
+}
+.contact-address {
+  color: #B995FF !important;
+}/* PREMIUM NAVIGATION BAR */
+.nav {
+  gap: 20px;
+}
+
+.navlinks {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.navlinks a {
+  color: #D0CDEA !important;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.25s ease;
+  white-space: nowrap;
+}
+
+.navlinks a:hover {
+  color: #A879FF !important;
+}
+
+.navlinks a.active {
+  color: #A879FF !important;
+  font-weight: 700;
+}
+
+.brand span {
+  color: #F0EEFF;
+  font-weight: 700;
+}
+
+.nav-cta {
+  background: linear-gradient(110deg, #7928F5, #A12BFF);
+  color: white !important;
+  border-radius: 30px;
+  padding: 12px 19px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: box-shadow 0.25s ease;
+}
+
+.nav-cta:hover {
+  box-shadow: 0 5px 20px rgba(133,43,255,0.35);
+}
+
+/* MOBILE NAVIGATION */
+@media (max-width: 900px) {
+  .navlinks {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .nav-cta {
+    display: none;
+  }
+}
