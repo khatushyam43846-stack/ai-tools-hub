@@ -1789,3 +1789,39 @@ html {
 .article a {
   color: #C49AFF !important;
 }
+/* STUDENT ARTICLE - FINAL TEXT CONTRAST FIX */
+
+.article,
+.article * {
+  color: #E8E8F8;
+}
+
+.article h1,
+.article h2,
+.article h3,
+.article h4,
+.article strong,
+.article b {
+  color: #FFFFFF !important;
+}
+
+.article p,
+.article li,
+.article span,
+.article label {
+  color: #E1E2F2 !important;
+}
+
+.article .tagline {
+  color: #C49AFF !important;
+}
+
+.article a {
+  color: #C49AFF !important;
+}
+
+.article .panel,
+.article .tip,
+.article .prompt {
+  color: #E8E8F8 !important;
+}
