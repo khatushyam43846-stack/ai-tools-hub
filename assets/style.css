@@ -1376,3 +1376,35 @@ footer a:hover {
     height: 34px;
   }
 }
+/* CLEAN AI LOGO DESIGN - NO ANIMATION */
+
+.ai-brand-tile {
+  animation: none !important;
+  transform: none !important;
+  background: rgba(20, 29, 62, 0.85) !important;
+  border: 1px solid #394779 !important;
+  border-radius: 18px !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25) !important;
+  transition: border-color 0.2s ease !important;
+}
+
+.ai-brand-tile:hover {
+  transform: none !important;
+  border-color: #9865FF !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25) !important;
+}
+
+.ai-brand-tile img {
+  width: 46px !important;
+  height: 46px !important;
+}
+
+.ai-brand-tile span {
+  color: #FFFFFF !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+}
+
+.ai-brand-tile:nth-child(n) {
+  animation: none !important;
+}
