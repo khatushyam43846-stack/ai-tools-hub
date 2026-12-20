@@ -1492,3 +1492,43 @@ footer a:hover {
     min-height: 105px;
   }
 }
+/* PREMIUM HERO POLISH */
+.design4-hero {
+  gap: 40px;
+  align-items: center;
+}
+
+.hero-copy {
+  max-width: 560px;
+}
+
+.hero-copy h1 {
+  line-height: 1.12;
+  letter-spacing: -1.5px;
+}
+
+.hero-subtitle {
+  line-height: 1.7;
+}
+
+.hero-button {
+  transition: box-shadow 0.25s ease, background 0.25s ease;
+}
+
+.hero-button:hover {
+  box-shadow: 0 8px 28px rgba(133, 43, 255, 0.35);
+}
+
+.ai-brand-showcase {
+  max-width: 440px;
+}
+
+@media (max-width: 650px) {
+  .design4-hero {
+    gap: 24px;
+  }
+
+  .hero-copy h1 {
+    letter-spacing: -0.5px;
+  }
+}
